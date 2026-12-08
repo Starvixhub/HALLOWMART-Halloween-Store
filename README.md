@@ -111,7 +111,7 @@ The project can also be deployed using GitHub Pages.
 ## 🌐 Live Demo
 
 - [🌐 GitHub Pages](https://starvixhub.github.io/HALLOWMART-Halloween-Store/)
-- [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a12705-fb4f-751c-9043-d74bf121b391)
+- [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a25758-e28d-7aac-b35a-b8ed98194d54)
 
 ## 📄 License
 
