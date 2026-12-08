@@ -117,10 +117,6 @@ The project can also be deployed using GitHub Pages.
 
 This project is licensed under the **MIT License**.
 
-See the `LICENSE` file for details.
-
-This project is licensed under the **MIT License**.
-
 See [`LICENSE`](https://github.com/Starvixhub/HALLOWMART-Halloween-Store/blob/main/LICENSE) for details.
 
 ---
