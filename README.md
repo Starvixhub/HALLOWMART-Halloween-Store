@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Hallowmart-Cover.jpg" altHALLOWMART | Halloween Store" width="100%">
+</p>
+
 # HALLOWMART | Halloween Store
 
 **A Halloween-themed e-commerce storefront featuring seasonal products, spooky visuals, and an interactive shopping experience.**
