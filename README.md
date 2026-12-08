@@ -110,13 +110,18 @@ The project can also be deployed using GitHub Pages.
 
 ## 🌐 Live Demo
 
-- [GitHub Pages](YOUR-GITHUB-PAGES-URL)
+- [🌐 GitHub Pages](https://starvixhub.github.io/HALLOWMART-Halloween-Store/)
+- [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a12705-fb4f-751c-9043-d74bf121b391)
 
 ## 📄 License
 
 This project is licensed under the **MIT License**.
 
 See the `LICENSE` file for details.
+
+This project is licensed under the **MIT License**.
+
+See [`LICENSE`](https://github.com/Starvixhub/HALLOWMART-Halloween-Store/blob/main/LICENSE) for details.
 
 ---
 
