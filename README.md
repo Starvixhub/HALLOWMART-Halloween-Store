@@ -12,6 +12,10 @@ The experience brings together curated product sections, category-based browsing
 
 With a dark visual environment, atmospheric Halloween imagery, and orange accent colors, HALLOWMART creates a distinctive seasonal identity while keeping the products at the center of the experience.
 
+<p align="center">
+  <img src="HALLOWMART-Screen.png" altHALLOWMART | Halloween Store" width="100%">
+</p>
+
 ## 🎃 Experience
 
 - Halloween-themed e-commerce landing page
